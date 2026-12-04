@@ -6,3 +6,5 @@ def division():
     a=input("Ingresa el primer numero: ")
     b=input("Ingresa el segundo numero: ")
     return a / b
+
+print(division())
